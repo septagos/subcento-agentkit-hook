@@ -1,0 +1,13 @@
+{
+  "name": "subcento-agentkit-hook",
+  "version": "0.1.0",
+  "description": "Fail-closed beforePayment reference hook that aborts x402 payments when a Subcento verdict is BLOCK, unverifiable, expired or unreachable",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "test": "node --experimental-strip-types --test test/"
+  },
+  "keywords": ["x402", "agentkit", "beforePayment", "pre-flight", "ed25519"],
+  "license": "MIT",
+  "engines": { "node": ">=22.6.0" }
+}
